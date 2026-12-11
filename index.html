@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隐私政策 · 视频变速 50x（Edge 扩展）</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 56px 20px 80px;
+    font-family: "Microsoft YaHei", "Segoe UI", system-ui, -apple-system, sans-serif;
+    background: #0d1015; color: #dfe4ec; line-height: 1.85; font-size: 16px;
+  }
+  main { max-width: 760px; margin: 0 auto; }
+  h1 { font-size: 27px; line-height: 1.35; margin: 0 0 6px; }
+  h1 small { display: block; font-size: 15px; font-weight: 400; color: #8b93a3; margin-top: 8px; }
+  h2 { font-size: 18px; margin: 38px 0 10px; padding-left: 10px; border-left: 3px solid #ffd166; }
+  p, li { color: #cfd6e2; }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  code { background: #1a1f28; border: 1px solid #2a3140; border-radius: 4px; padding: 1px 5px; font-size: 14px; }
+  .lead {
+    margin: 22px 0 6px; padding: 16px 18px; border-radius: 10px;
+    background: rgba(255, 209, 102, .08); border: 1px solid rgba(255, 209, 102, .35);
+    color: #ffe0a3; font-weight: 600;
+  }
+  .meta { color: #7f8798; font-size: 13.5px; margin-top: 4px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 14.5px; }
+  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid #232a35; vertical-align: top; }
+  th { color: #9aa3b4; font-weight: 600; }
+  hr { border: 0; border-top: 1px solid #232a35; margin: 46px 0 34px; }
+  a { color: #8fb8ff; }
+  .en h2 { border-left-color: #6ea8fe; }
+  footer { margin-top: 42px; color: #717a8b; font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>隐私政策 · 视频变速 50x
+    <small>Privacy Policy for the “视频变速 50x” Edge extension</small>
+  </h1>
+  <div class="meta">生效日期：2026-12-11 · 适用版本：3.5.0 及以后 · 开发者：个人开发者（下称“本扩展”）</div>
+
+  <div class="lead">一句话：本扩展不收集、不存储、不上传任何个人信息，不联网、不含广告与统计，所有设置只保存在你自己的浏览器里。</div>
+
+  <h2>一、本扩展处理哪些数据</h2>
+  <p>本扩展只在你的设备本地读写以下内容，全部与功能直接相关：</p>
+  <table>
+    <tr><th>数据</th><th>用途</th><th>存放位置</th><th>是否上传</th></tr>
+    <tr><td>倍速、换挡规则、开关状态、界面语言</td><td>下次打开时沿用你的设置</td><td>浏览器本地存储 <code>chrome.storage.local</code></td><td>否</td></tr>
+    <tr><td>当前网页中 <code>&lt;video&gt;</code> 的播放状态（时长、当前位置、缓冲范围、播放速度）</td><td>在弹出面板中显示进度、实测速度与缓存状态</td><td>仅在内存中，页面关闭即消失</td><td>否</td></tr>
+  </table>
+  <p>本扩展<strong>不读取</strong>网页正文、不读取表单内容、不读取账号信息、不读取浏览历史。</p>
+
+  <h2>二、权限用途说明</h2>
+  <ul>
+    <li><strong>storage</strong>：把上述设置保存在本机。</li>
+    <li><strong>scripting</strong>：向网页注入控制脚本，以便对网页自带的播放器发送倍速、进度、播放/暂停指令。</li>
+    <li><strong>在所有网站上读取和更改数据（host_permissions: &lt;all_urls&gt;）</strong>：视频可能出现在任意网站，只有获得该站点的访问权限才能在对应页面控制播放器。本扩展不会因此收集或外传任何页面内容。</li>
+    <li><strong>sidePanel</strong>：把控制面板显示在浏览器侧边栏中。</li>
+    <li><strong>contextMenus</strong>：在扩展图标的右键菜单中增加“在侧边栏打开”一项。</li>
+  </ul>
+
+  <h2>三、网络与第三方</h2>
+  <ul>
+    <li>本扩展<strong>没有任何网络请求</strong>，不连接任何服务器、接口或 CDN。</li>
+    <li>不含任何第三方 SDK、统计埋点、广告、崩溃上报或账号体系。</li>
+    <li>不使用 Cookie、不使用指纹识别、不做用户画像。</li>
+    <li>不会向任何第三方出售、出租或共享数据（因为不存在可共享的数据）。</li>
+  </ul>
+
+  <h2>四、数据保留与删除</h2>
+  <p>设置数据保存在你的浏览器本地，随浏览器配置一同存在。你可以随时在扩展面板中修改，或在 <code>edge://extensions</code> 中移除本扩展——移除后这些本地数据会被浏览器一并清除。开发者手上没有任何你的数据副本。</p>
+
+  <h2>五、未成年人</h2>
+  <p>本扩展不面向未成年人收集任何信息，也不具备收集能力。</p>
+
+  <h2>六、政策变更</h2>
+  <p>若未来版本引入需要处理数据的新功能，本页面会在发布前更新，并在扩展的版本说明中明确写出。继续使用即表示你接受更新后的政策。</p>
+
+  <h2>七、联系方式</h2>
+  <p>与本扩展的隐私相关问题，可在政策仓库提交 Issue：<a href="https://github.com/nuomiya278/vs-privacy/issues">github.com/nuomiya278/vs-privacy/issues</a>。也可在扩展商店详情页通过开发者联系入口反馈。</p>
+
+  <hr>
+
+  <section class="en">
+    <h2>Privacy Policy (English)</h2>
+    <p><strong>Summary:</strong> this extension collects no personal data. It makes no network requests, contains no analytics or ads, and stores its settings only in your browser’s local storage.</p>
+
+    <p><strong>What is processed.</strong> (1) Your preferences — playback speed, the end-of-video gear rule, toggles and interface language — saved via <code>chrome.storage.local</code> on your device. (2) The playback state of <code>&lt;video&gt;</code> elements on the current page (duration, position, buffered range, rate), held in memory only to render the popup panel. Nothing is ever transmitted anywhere.</p>
+
+    <p><strong>Permissions.</strong> <em>storage</em> keeps your settings locally; <em>scripting</em> injects the controller that sends speed/seek/play commands to the page’s own player; <em>site access on all sites</em> is required because videos can appear on any website and the extension can only act on pages it may access — page content is never collected; <em>sidePanel</em> hosts the panel in the browser sidebar; <em>contextMenus</em> adds an “Open in side panel” item to the toolbar icon’s context menu.</p>
+
+    <p><strong>No third parties.</strong> No servers, SDKs, advertising, crash reporting, accounts, cookies or fingerprinting. No data is sold or shared, because none is collected.</p>
+
+    <p><strong>Retention.</strong> Settings live in your browser profile and are removed when you uninstall the extension. The developer holds no copy of your data.</p>
+
+    <p><strong>Children.</strong> The extension does not collect information from anyone, including children.</p>
+
+    <p><strong>Changes.</strong> If a future version ever needs to process data, this page will be updated before release and the change will be noted in the release notes.</p>
+
+    <p><strong>Contact.</strong> Privacy questions can be filed as an issue at <a href="https://github.com/nuomiya278/vs-privacy/issues">github.com/nuomiya278/vs-privacy/issues</a>, or sent through the developer contact entry on the extension’s store listing.</p>
+  </section>
+
+  <footer>视频变速 50x · Edge 扩展 · 本页面为纯静态页，可直接托管在任意静态站点。</footer>
+</main>
+</body>
+</html>
